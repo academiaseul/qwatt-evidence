@@ -1,0 +1,8 @@
+{
+  "batch_id": "qwatt-chispa-01-000101",
+  "seq": 101,
+  "sha256": "88689b74c3b004dc5b997f36c1469b81ac8d1002e7ef85635e44034964638f5b",
+  "tx_hash": "87e6332c5658cf80a533aadea46a6685c73bf1f96122965864c3395b2a036c91",
+  "ledger": 6484965,
+  "anchored_at": "2026-12-28T09:01:26Z"
+}
