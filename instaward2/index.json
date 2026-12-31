@@ -1,10 +1,10 @@
 {
-  "latest_batch_id": "qwatt-chispa-01-000184",
-  "latest_seq": 184,
-  "head_sha256": "ac827bef008ca615025faa00755604fdd353e52eaaf7b46900e871d76d35989b",
-  "cumulative_mwh": 6523197,
+  "latest_batch_id": "qwatt-chispa-01-000185",
+  "latest_seq": 185,
+  "head_sha256": "fa63f758c5903d2c372af951a459d96a8b71c28a0f2363b891c9234c6bfddc8d",
+  "cumulative_mwh": 6588168,
   "spec_version": "1.0.0",
   "schema_version": "1.1.0",
-  "last_ts_start": "2026-12-31T19:55:00.000Z",
+  "last_ts_start": "2026-12-31T20:55:00.000Z",
   "site_id": "qwatt-chispa-01"
 }
