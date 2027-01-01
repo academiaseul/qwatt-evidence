@@ -202,3 +202,4 @@
 {"batch_id":"qwatt-chispa-01-000201","seq":201,"sha256":"444bfbbe4e4221b273f7c8ff923903958133f01d7d8b0d26b277c7aa71e1ee48","status":"accepted","reasons":[]}
 {"batch_id":"qwatt-chispa-01-000202","seq":202,"sha256":"86c95912f8f17f18ac384b29130d55fbced577b7a56a854f688244d4b27b6c42","status":"accepted","reasons":[]}
 {"batch_id":"qwatt-chispa-01-000203","seq":203,"sha256":"d014f6072a32d25ab566f707705fb78b17e4b1eb56bdbb9927159be9f90f52ee","status":"accepted","reasons":[]}
+{"batch_id":"qwatt-chispa-01-000204","seq":204,"sha256":"d8c086f492f7e21c21c0849963030625b5c221e7bf4ff56393ee960672965980","status":"accepted","reasons":[]}
